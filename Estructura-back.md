@@ -1,0 +1,1 @@
+[Estructura de base de datos](https://lucid.app/invitations/accept/9b64a432-996f-4122-a4e0-92a1cc8d43c5)
